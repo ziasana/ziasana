@@ -38,6 +38,19 @@ I enjoy building **clean, scalable systems** and products that solve real proble
 
 - **[AI Language Learning Platform](https://github.com/ziasana/deutsch-bridge-app)**  
   Full-stack application with authentication, vocabulary management, and progress tracking.
+  live: (https://deutsch-bridge-app.vercel.app)
+
+- **[One Good Thing — Mobile app,Web app](https://github.com/ziasana/One-Good-Thing)** 
+  One Good Thing — Mobile app matching users with small, nearby volunteering opportunities that fit the time they have right now.
+  Skills: React Native, Expo, TypeScript, Zustand, React Query, Java, Spring Boot, PostgreSQL, Flyway, Docker, RevenueCat, REST APIs
+  live: (https://one-good-thing-theta.vercel.app)
+  
+- **[Job-Tracker — Web app](https://github.com/ziasana/job-tracker)** 
+ Personal app for tracking job applications (status, date, source) with exportable reports; Next.js, PostgreSQL (Neon), Vercel.
+
+- **[Job-Aggregator — Web app](https://github.com/ziasana/job-aggregator)** 
+  Portfolio-Projekt, das Stellenanzeigen aus mehreren öffentlichen Quellen (u. a. Arbeitnow, Adzuna, Bundesagentur für Arbeit) in einer  durchsuchbaren Oberfläche bündelt – konzeptionell an Jooble angelehnt; Backend mit
+Java/Spring Boot, geplante Integration mit dem Job-Tracker.
 
 - **[Movie Library](https://github.com/ziasana/movie-library)**  
   Secure REST API using Spring Boot, Spring Security, JWT, and PostgreSQL.
