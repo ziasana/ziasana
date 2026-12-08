@@ -36,9 +36,9 @@ I enjoy building **clean, scalable systems** and products that solve real proble
 ---
 ## 📌 Featured Projects
 
-- **[AI Language Learning Platform](https://github.com/ziasana/deutsch-bridge-app)**  
+- **[AI Language Learning Platform](https://github.com/ziasana/deutsch-certify-app)**  
   Full-stack application with authentication, vocabulary management, and progress tracking.
-  live: (https://deutsch-bridge-app.vercel.app)
+  live: (https://deutschcertify.com)
 
 - **[One Good Thing — Mobile app,Web app](https://github.com/ziasana/One-Good-Thing)** 
   One Good Thing — Mobile app matching users with small, nearby volunteering opportunities that fit the time they have right now.
